@@ -1,0 +1,265 @@
+{
+  "generated_at": "2026-12-31T01:16:18.607084+00:00",
+  "date_window": {
+    "min": "2026-11-01",
+    "max": "2026-12-31"
+  },
+  "total_raw": 9463,
+  "ats_sites_scanned": 11792,
+  "dropped": {
+    "not_data_ai": 5749,
+    "non_stage_title": 97,
+    "outside_idf": 1112,
+    "too_old_before_nov2026": 69,
+    "dead_link_404": 3,
+    "missing_title_or_url": 65
+  },
+  "duplicates_removed": 882,
+  "total_verified": 1486,
+  "total_dated_nov_dec": 1106,
+  "total_direct_postings": 1263,
+  "total_core": 1070,
+  "total_adjacent": 416,
+  "total_bac3_only": 20,
+  "total_autres_bac": 534,
+  "total_bac_non_precise": 932,
+  "total_bac3_ok": 20,
+  "total_april_2027_or_spring": 57,
+  "by_month": {
+    "2026-12": 721,
+    "2026-11": 385,
+    "non_date": 380
+  },
+  "by_domain": {
+    "IA & ML / GenAI": 751,
+    "Data Analyst & BI": 393,
+    "Data Science": 144,
+    "Data Engineering": 73,
+    "Data & Digital / IA": 64,
+    "Data Governance & PM": 61
+  },
+  "by_dept": {
+    "75": 606,
+    "92": 471,
+    "78": 135,
+    "91": 115,
+    "93": 78,
+    "94": 55,
+    "95": 12,
+    "77": 9,
+    "IDF": 5
+  },
+  "by_source": {
+    "Welcome to the Jungle": 539,
+    "the-inroad (site carrière)": 223,
+    "1jeune1solution": 171,
+    "Glassdoor FR": 127,
+    "Adzuna FR": 112,
+    "Jobijoba": 85,
+    "Meteojob": 49,
+    "SmartRecruiters": 48,
+    "LinkedIn Jobs": 46,
+    "Orange Jobs": 11,
+    "SuccessFactors": 11,
+    "Station F": 11,
+    "France Travail": 9,
+    "Lever": 9,
+    "Ashby": 8,
+    "GitHub Tracker (FR)": 6,
+    "Workday": 4,
+    "Workable": 4,
+    "GitHub Tracker (EU)": 3,
+    "TalentSoft": 2,
+    "TotalEnergies": 2,
+    "Arbeitnow": 1,
+    "Cailloo": 1,
+    "Recruitee": 1,
+    "Greenhouse": 1,
+    "Inria": 1,
+    "Talent.com FR": 1
+  },
+  "by_bac": {
+    "Non précisé": 932,
+    "Bac+5": 374,
+    "Bac+4/5": 81,
+    "Bac+4": 71,
+    "Bac+3/4/5": 11,
+    "Bac+3": 8,
+    "PhD / Doctorat": 8,
+    "Bac+2/3": 1
+  },
+  "by_bac_bucket": {
+    "autres_bac": 534,
+    "non_precise": 932,
+    "bac3": 20
+  },
+  "by_start": {
+    "Non précisé": 1082,
+    "Courant 2027": 230,
+    "Janvier 2027": 60,
+    "Mars 2027": 38,
+    "Février 2027": 30,
+    "Dès que possible": 16,
+    "Printemps 2027 (mars–mai)": 10,
+    "Avril 2027": 9,
+    "Été 2027": 6,
+    "Automne 2027": 3,
+    "Mai 2027": 2
+  },
+  "top_companies": [
+    {
+      "name": "Thales",
+      "count": 115
+    },
+    {
+      "name": "Wavestone",
+      "count": 74
+    },
+    {
+      "name": "Natixis",
+      "count": 64
+    },
+    {
+      "name": "Crédit Agricole",
+      "count": 47
+    },
+    {
+      "name": "Groupe Talents Handicap",
+      "count": 24
+    },
+    {
+      "name": "Société Générale",
+      "count": 18
+    },
+    {
+      "name": "SFR - Altice France",
+      "count": 17
+    },
+    {
+      "name": "BNP Paribas",
+      "count": 16
+    },
+    {
+      "name": "VINCI Construction",
+      "count": 16
+    },
+    {
+      "name": "Carrefour",
+      "count": 15
+    },
+    {
+      "name": "Dassault Systèmes",
+      "count": 14
+    },
+    {
+      "name": "Orange",
+      "count": 12
+    },
+    {
+      "name": "Safran",
+      "count": 12
+    },
+    {
+      "name": "EDF",
+      "count": 10
+    },
+    {
+      "name": "ALTEN",
+      "count": 9
+    },
+    {
+      "name": "SERVIER",
+      "count": 8
+    },
+    {
+      "name": "Deloitte",
+      "count": 7
+    },
+    {
+      "name": "Hermès",
+      "count": 7
+    },
+    {
+      "name": "Coface",
+      "count": 7
+    },
+    {
+      "name": "Valeo",
+      "count": 7
+    }
+  ],
+  "top_stack": [
+    {
+      "name": "Python",
+      "count": 357
+    },
+    {
+      "name": "LLM / GenAI",
+      "count": 252
+    },
+    {
+      "name": "SQL",
+      "count": 168
+    },
+    {
+      "name": "Power BI",
+      "count": 115
+    },
+    {
+      "name": "Excel",
+      "count": 115
+    },
+    {
+      "name": "Git",
+      "count": 94
+    },
+    {
+      "name": "RAG",
+      "count": 55
+    },
+    {
+      "name": "PyTorch",
+      "count": 43
+    },
+    {
+      "name": "Computer Vision",
+      "count": 39
+    },
+    {
+      "name": "GCP",
+      "count": 35
+    },
+    {
+      "name": "Tableau",
+      "count": 32
+    },
+    {
+      "name": "Azure",
+      "count": 32
+    },
+    {
+      "name": "Docker",
+      "count": 29
+    },
+    {
+      "name": "Pandas",
+      "count": 28
+    },
+    {
+      "name": "TensorFlow",
+      "count": 27
+    },
+    {
+      "name": "NLP",
+      "count": 26
+    },
+    {
+      "name": "AWS",
+      "count": 24
+    },
+    {
+      "name": "scikit-learn",
+      "count": 23
+    }
+  ]
+}

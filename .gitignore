@@ -1,0 +1,18 @@
+# Environnements et outils locaux
+.chrome-cdp-9222/
+.venv-crawl/
+scripts/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Captures et fichiers bruts volumineux non nécessaires au site
+shots/
+data/raw/
+data/ats_slugs.json
+data/ats_slugs_eu.json
+data/fr_companies_wttj.json
+data/workday_boards.json
+data/thousands_ats_stats.json
+research/
+scripts/
